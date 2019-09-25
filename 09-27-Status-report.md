@@ -5,6 +5,8 @@
 
 ## Isaiah Grace
 
+[Sample image](https://drive.google.com/file/d/1phD8HHWj3Pzx2hLBWKceo4csSC8_r7FA/view?usp=sharing)
+
 ## John Martinuk
 
 ## Brian Graves
