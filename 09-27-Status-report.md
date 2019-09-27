@@ -21,9 +21,9 @@
 ## Brian Graves
 1. What have you done recently?
    * Completed XOR polymorphic logic schematic.
-[XOR Schematic] (https://drive.google.com/open?id=1WXHPHTCz90IawlIeWVazUVBZ5ZaxMyG9)
+    [XOR Schematic] (https://drive.google.com/open?id=1WXHPHTCz90IawlIeWVazUVBZ5ZaxMyG9)
    * Tested XOR schematic and made sure it worked across appropriate voltages.
-[sample XOR test case 0V B input A 0-1.2V] (https://drive.google.com/open?id=1417Gfwgd6709Bli5mP4_UhMv7_FcdBWr) 
+    [sample XOR test case 0V B input A 0-1.2V] (https://drive.google.com/open?id=1417Gfwgd6709Bli5mP4_UhMv7_FcdBWr) 
    * Began working with layout software Cadence, completing tutorial. 
 2. What will you do before next progress check?
    * Continue to learn more about Cadence
