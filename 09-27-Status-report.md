@@ -19,7 +19,7 @@
 ## John Martinuk
  1. What have you done recently?
       a. Created systemVerilog source for NAND/NOR Gate 
-      (https://github.com/IsaiahGrace/POLI/tree/master/Sep27/John/Polymorphic_NAND_NOR/systemVerilog)
+      (https://github.com/IsaiahGrace/POLI/tree/master/src)
 
       b. Working through DRC errors with placing NMOS and PMOS transistors too close to one another
       (https://github.com/IsaiahGrace/POLI/tree/master/Sep27/John/Polymorphic_NAND_NOR/layout) 
