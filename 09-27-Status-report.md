@@ -25,7 +25,7 @@
       (https://github.com/IsaiahGrace/POLI/tree/master/Sep27/John/Polymorphic_NAND_NOR/layout) 
 
       c. Still working on systemVerilog source for 32-bit CRC generator
-      (https://github.com/IsaiahGrace/POLI/tree/master/Sep27/John/32bit_crc_generator) 
+      (https://github.com/IsaiahGrace/POLI/tree/master/src) 
  
 2. What will you do before the next progress check?
       a. DRC and LVS will be complete for NAND/NOR layout
