@@ -17,9 +17,9 @@
 ## John Martinuk
 
 1. What have you done recently?
-    * Created systemVerilog source for NAND/NOR Gate /src
-    * Finished layout of both analog and digit NAND/NOR gate implementations. DRC, LVS, and PEX results can be found at /Oct 4/John
-    * Still working on systemVerilog source and testbench for 32-bit CRC generator /src
+    * Created systemVerilog source for NAND/NOR Gate ( https://github.com/IsaiahGrace/POLI/tree/master/src )
+    * Finished layout of both analog and digit NAND/NOR gate implementations. DRC, LVS, and PEX results can be found at ( https://github.com/IsaiahGrace/POLI/tree/master/Oct%204/John )
+    * Still working on systemVerilog source and testbench for 32-bit CRC generator ( https://github.com/IsaiahGrace/POLI/tree/master/src )
 
 2. What will you do before the next progress check?
     * The voltage and timing characteristic will be collected with liberate and the abstract for the cell will be complete
