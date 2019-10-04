@@ -17,15 +17,15 @@
 ## John Martinuk
 
 1. What have you done recently?
-        *Created systemVerilog source for NAND/NOR Gate /src
-        *Working through DRC errors with placing NMOS and PMOS transistors too close to one another /Sep27/John/Polymorphic_NAND_NOR/layout
-        *Still working on systemVerilog source for 32-bit CRC generator /src
+    * Created systemVerilog source for NAND/NOR Gate /src
+    * Working through DRC errors with placing NMOS and PMOS transistors too close to one another /Sep27/John/Polymorphic_NAND_NOR/layout
+    * Still working on systemVerilog source for 32-bit CRC generator /src
 
 2. What will you do before the next progress check?
-        *DRC and LVS will be complete for NAND/NOR layout
-        *crc32.sv revision 1 will done
+    * DRC and LVS will be complete for NAND/NOR layout
+    * crc32.sv revision 1 will done
 
 3. What are you unsure about?
-        *How to use Liberate to collect the voltage and timing characteristics, but we have collected resources/ documentation from Dr. Swabbey to supplement the lack of experience with this process.
+    * How to use Liberate to collect the voltage and timing characteristics, but we have collected resources/ documentation from Dr. Swabbey to supplement the lack of experience with this process.
 
 ## Brian Graves
