@@ -7,12 +7,19 @@
  1. What have you done recently? (Post interesting plots or schematics or photos)
     * Wrote control_register interface file
     * Wrote an outline of register_file module code
+    * Created a register mapping for the apb_slave (see apb_slave_if.vh)
+    * Figured out RTL simulation workflow with Questa Sim (Using adapted ECE 437 simulation process)
     * Updated apb_slave module logic
     * Created simulation files for XOR_BUF to simulate the functionality of the gates
     * Adapted John's simulation files for NAND_NOR: Fixed typo's and standardized module names
     * Added assertions to XOR_BUF and NAND_NOR simulation files to ensure that Vxx != Vyy (outputs would be invalid in this situation)
  2. What will you do before the next progress check?
+    * Working demonstration of register file logic
+    * Testbench for register file
+    * Beginning of testbench to display functionality of entire POLI logic
  3. What are you unsure about?
+    * How will I simulate mapped modules?
+    * What work do I need in order to interface with the Concertal tools?
 
 ## John Martinuk
 
