@@ -5,7 +5,12 @@
 
 ## Isaiah Grace
  1. What have you done recently? (Post interesting plots or schematics or photos)
+    * Researched clocking blocks to be used in testbench code
+    * Went rafting a lot this past weekend (also went kayaking)
  2. What will you do before the next progress check?
+    * Midterm demo preparation
+    * Register map documentation
+    * (after mid-term demo) Create sample code to be used to test our module using the processor
  3. What are you unsure about?
 
 ## John Martinuk
