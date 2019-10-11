@@ -15,8 +15,11 @@
 
 ## John Martinuk
 1. What have you done recently?
+    * Developed characterization script, still debugging. It's about (~ 80%) done
 2. What will you do before the next progress check?
+    * Characterization of the NAND/NOR gate
 3. What are you unsure about?
+    * Forcing SystemVerilog to use our gates, might have to write the regular verilog ourselves
 
 ## Brian Graves
 1. What have you done recently?
