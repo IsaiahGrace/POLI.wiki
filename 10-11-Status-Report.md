@@ -15,5 +15,9 @@
 
 ## Brian Graves
 1. What have you done recently?
+  * Completed XOR Buffer and passed DRC checks. https://drive.google.com/open?id=1tdLNci2tHnyoO6tfiaHVg60tdiu9Lxfs
+  * Created second version of schematic incorporating input and output pins.  https://drive.google.com/open?id=1WSU_9iQqz4lSkIYKKOksmYlubRYXTLP0  
 2. What will you do before next progress check?
+  * Complete LVS check and begin work on characterization.  
 3. What are you unsure about?
+  * How to perform an LVS check?
