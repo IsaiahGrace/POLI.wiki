@@ -1,5 +1,6 @@
 ## Isaiah Grace
  1. What have you done recently? (Post interesting plots or schematics or photos)
+    * Updates to standalone diagram
  2. What will you do before the next progress check?
  3. What are you unsure about?
 
