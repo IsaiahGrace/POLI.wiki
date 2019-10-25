@@ -3,6 +3,7 @@
     * Updates to many of the diagrams on the design doc v3
     * Created a vectorized version of XOR/BUF schematic for presentation
     * Worked with SoCET integration team to plan out peripheral integration
+    * Created and started our wiki page in the SoCET team wiki [[https://wiki.itap.purdue.edu/display/ecedesign/Polymorphic+Logic]]
  2. What will you do before the next progress check?
     * Make more user documentation for APB peripheral
     * Create presentation quality views of layouts (if we want to prioritize them)
