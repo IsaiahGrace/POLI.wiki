@@ -14,7 +14,7 @@
  1. What have you done recently? (Post interesting plots or schematics or photos)
     * Conducted transient analysis for the virtuoso schematic of both the NAND/NOR ( [NAND/NOR Transient](https://raw.githubusercontent.com/IsaiahGrace/POLI/master/Pictures/NAND_NOR_functionality1.png) ) and XOR/BUF cells ( [XOR/BUF Transient](https://raw.githubusercontent.com/IsaiahGrace/POLI/master/Pictures/XOR_BUF_functionality.png) )
     * Updated NAND/NOR gate so that it is easier to place and route in a more congested design
-    * Characterized the NAND/NOR and XOR/BUF cells ( ![screenshot of liberty file](https://raw.githubusercontent.com/IsaiahGrace/POLI/master/Pictures/Screenshot-65.png) )
+    * Characterized the NAND/NOR and XOR/BUF cells ( [screenshot of liberty file](https://raw.githubusercontent.com/IsaiahGrace/POLI/master/Pictures/Screenshot-65.png) )
  2. What will you do before the next progress check?
  3. What are you unsure about?
 
