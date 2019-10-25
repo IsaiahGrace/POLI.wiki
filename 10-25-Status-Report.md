@@ -12,7 +12,8 @@
 
 ## John Martinuk
  1. What have you done recently? (Post interesting plots or schematics or photos)
-    * Conducted transient analysis for the virtuoso schematic of both the NAND/NOR and XOR/BUF cells
+    * Conducted transient analysis for the virtuoso schematic of both the NAND/NOR and XOR/BUF cells:
+
     * Updated NAND/NOR gate so that it is easier to place and route in a more congested design
  2. What will you do before the next progress check?
  3. What are you unsure about?
