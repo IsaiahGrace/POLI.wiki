@@ -1,8 +1,13 @@
 ## Isaiah Grace
  1. What have you done recently? (Post interesting plots or schematics or photos)
-    * Updates to standalone diagram
+    * Updates to many of the diagrams on the design doc v3
+    * Created a vectorized version of XOR/BUF schematic for presentation
+    * Worked with SoCET integration team to plan out peripheral integration
  2. What will you do before the next progress check?
+    * Make more user documentation for APB peripheral
+    * Create presentation quality views of layouts (if we want to prioritize them)
  3. What are you unsure about?
+    * Which kind of FPGA's would be appropreate for our team to purchase for prototyping?
 
 ## John Martinuk
  1. What have you done recently? (Post interesting plots or schematics or photos)
