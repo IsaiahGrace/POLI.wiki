@@ -13,11 +13,14 @@
 ## John Martinuk
  1. What have you done recently? (Post interesting plots or schematics or photos)
     * Conducted transient analysis for the virtuoso schematic of both the NAND/NOR ( [NAND/NOR Transient](https://raw.githubusercontent.com/IsaiahGrace/POLI/master/Pictures/NAND_NOR_functionality1.png) ) and XOR/BUF cells ( [XOR/BUF Transient](https://raw.githubusercontent.com/IsaiahGrace/POLI/master/Pictures/XOR_BUF_functionality.png) )
-    * Updated NAND/NOR gate so that it is easier to place and route in a more congested design
+    * Updated NAND/NOR gate so that it is easier to place and route in a more congested design ( [new layout](https://raw.githubusercontent.com/IsaiahGrace/POLI/master/Pictures/Screenshot-59.png) )
     * Characterized the NAND/NOR and XOR/BUF cells ( [screenshot of liberty file](https://raw.githubusercontent.com/IsaiahGrace/POLI/master/Pictures/Screenshot-65.png) )
+    * Place and routed IO Pad test structure ( [zoomed out](https://raw.githubusercontent.com/IsaiahGrace/POLI/master/Pictures/Screenshot-51.png) [zoomed in](https://raw.githubusercontent.com/IsaiahGrace/POLI/master/Pictures/Screenshot-69.png) )
  2. What will you do before the next progress check?
+    * Have the apb slave top module integrated in the SoCET Team's build.
  3. What are you unsure about?
-
+    * Finding the best way to not have our cell's optimized out when synthesis comes. Worst case scenario we fix it by hand like we did for the IO pad test structure.
+  
 ## Brian Graves
  1. What have you done recently? (Post interesting plots or schematics or photos)
  2. What will you do before the next progress check?
