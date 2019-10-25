@@ -23,13 +23,13 @@
   
 ## Brian Graves
  1. What have you done recently? (Post interesting plots or schematics or photos)
-  * Finished XOR/BUFF characterization tests.
-  * Updated diagrams for design doc 3.
-  * Updated schematic and layout of XOR/Buff to new version. https://drive.google.com/open?id=1ZP6FffWjCTsceDnK5uUKPVBG-ZiAXJkH https://drive.google.com/open?id=12wbJub88yU3KgrOp3FOWvy9WcZBP7pUl
-  * Completed abstaract and characterization for Midterm demo.
-  * Prepared midterm demo presentation. 
+   * Finished XOR/BUFF characterization tests.
+   * Updated diagrams for design doc 3.
+   * Updated schematic and layout of XOR/Buff to new version. https://drive.google.com/open?id=1ZP6FffWjCTsceDnK5uUKPVBG-ZiAXJkH https://drive.google.com/open?id=12wbJub88yU3KgrOp3FOWvy9WcZBP7pUl
+   * Completed abstaract and characterization for Midterm demo.
+   * Prepared midterm demo presentation. 
  2. What will you do before the next progress check?
-  * Continue to iterate on XOR/BUFF design to make sure it is optimized. 
-  * Look into FPGA's for prototype 
+   * Continue to iterate on XOR/BUFF design to make sure it is optimized. 
+   * Look into FPGA's for prototype 
  3. What are you unsure about?
-  * How to implement FPGA's for prototypeing
+   * How to implement FPGA's for prototypeing
