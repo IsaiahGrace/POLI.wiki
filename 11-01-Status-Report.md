@@ -8,7 +8,7 @@
       * Eye diagram (USB data)
       * USB Bus Decode (Fancy oscilloscope)
       * SPI Bus Decode (Decode screen data sent to Tetris screen from ECE 362 Mini-Project)
-      * FPGA Programming? (APB bus integration?)
+      * 433 MHz Tx/Rx module, create documentation and characteristics o help them be usable
       * Power vs CPU load (Raspberry pi + GPS module with and without 1Hz GPS update)
  3. What are you unsure about?
     * How will I demonstrate FPGA programming, and what measurements will I take?
